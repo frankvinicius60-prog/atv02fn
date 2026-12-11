@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Georgia", "Times New Roman", serif;
+  --color-ink: #12263a;
+  --color-mist: #e6eef0;
+  --color-signal: #d7263d;
+  --color-moss: #2f7d5b;
+}
